@@ -1,0 +1,9 @@
+Package: com.user.garamondfont
+Name: GaramondFont
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Replaces the system font with Apple Garamond
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: mobilesubstrate
